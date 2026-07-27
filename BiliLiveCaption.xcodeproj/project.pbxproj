@@ -1,0 +1,612 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00F2A98E0E718BB35E7CC6F8 /* BiliLiveCaptionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F27A784D2A6B22227422523 /* BiliLiveCaptionApp.swift */; };
+		0E285C9BA95F4C9B2C484583 /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AA3685F191E793DED2423E4 /* Network.framework */; };
+		172A481AAA584AB29C2392F1 /* CaptionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1579DB5299F38344064FB3D7 /* CaptionStore.swift */; };
+		207B36FDB279526367158F49 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = F70D1DFA74C8ED8903242CBB /* popup.css */; };
+		38F5BC4C783977CBB81CBF70 /* ScreenCaptureKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 28638E4E0944D8C11AA6067F /* ScreenCaptureKit.framework */; };
+		3D60C40765EF54639C82E003 /* SharedConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3ED27DA7601A94C4E54D3A /* SharedConfig.swift */; };
+		3DE32EF4727298FA802BFEA5 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 283FFEB4CA2019E655391402 /* SafariServices.framework */; };
+		6126322C39A9E7AC18441268 /* CaptionFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 802679927ABFB244419E3E25 /* CaptionFormatter.swift */; };
+		62C92AD2D3C15BFEDC97200C /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 587F7F96A7971DDD37D0E094 /* manifest.json */; };
+		636D712ED27C9C2402C671DA /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = CBCC4554CEF8FE8513320E39 /* content.js */; };
+		6B95F06616C134B56238BCCD /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = B801477B28956A447D24D3EF /* background.js */; };
+		6EE9F08311D78B283EF232E3 /* LocalCaptionServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20F4B94C3B8791AD8BE8B644 /* LocalCaptionServer.swift */; };
+		72DD5034C6EFEACEBDC107F1 /* CaptionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35EC794C41D33B5787BC569 /* CaptionCoordinator.swift */; };
+		85E035BA9C87E4D26E01DADC /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 2CBC0D3905F6858BB1CCC3C2 /* popup.html */; };
+		8EDA17CBFBA4D4F83D513078 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 8ACBFAD6FE70BDB6867DAD52 /* popup.js */; };
+		AC34121055C154D57E04F110 /* caption-logic.js in Resources */ = {isa = PBXBuildFile; fileRef = 1BC0D1BF1B340E7C378B3DEC /* caption-logic.js */; };
+		B4569BC779EA44A56E084458 /* SafariAudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14187ABAF069ECB2AEDB9F97 /* SafariAudioCapture.swift */; };
+		B8E4046AE830AE0E91C6F883 /* SpeechRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECB3FEB9C002844C83AD7FE /* SpeechRecognitionService.swift */; };
+		BABDE7B3FC32102A74A9733F /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77992CF36BC7271D2514E0FE /* Speech.framework */; };
+		BBEBD64D589231BE02AE5BB2 /* content.css in Resources */ = {isa = PBXBuildFile; fileRef = B2AEC7DF2BB4B8383ACF626A /* content.css */; };
+		CA0B9E98D47D761B66131A41 /* SharedConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3ED27DA7601A94C4E54D3A /* SharedConfig.swift */; };
+		DBB2F051BF7E53B35CAD121F /* BiliLiveCaptionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B14EC604B0C537D3F4555232 /* BiliLiveCaptionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DE799E9866DA44D8646D85AB /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C77252E63564138B2803346F /* AppKit.framework */; };
+		F2DCE0BF06662E5CC53677A7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCCF8BC030BCFCAD7A1FFC4F /* ContentView.swift */; };
+		F563E9644A52926CE0379110 /* SafariServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 283FFEB4CA2019E655391402 /* SafariServices.framework */; };
+		FD9E1203AEFF43AF721BE454 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CB55511C7965BF76AD778F2 /* SafariWebExtensionHandler.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8C9BB710CECE6C949FF7D784 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0C650D072FA45843D331D0F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9A657C2B9BB516CAA5DCA1D1;
+			remoteInfo = BiliLiveCaptionExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		18A82BED4F54B4EBB2958E66 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DBB2F051BF7E53B35CAD121F /* BiliLiveCaptionExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		07A39BB2A67D6D40CE40A3C6 /* BiliLiveCaption.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BiliLiveCaption.entitlements; sourceTree = "<group>"; };
+		14187ABAF069ECB2AEDB9F97 /* SafariAudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariAudioCapture.swift; sourceTree = "<group>"; };
+		1579DB5299F38344064FB3D7 /* CaptionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionStore.swift; sourceTree = "<group>"; };
+		1BC0D1BF1B340E7C378B3DEC /* caption-logic.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "caption-logic.js"; sourceTree = "<group>"; };
+		20F4B94C3B8791AD8BE8B644 /* LocalCaptionServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalCaptionServer.swift; sourceTree = "<group>"; };
+		283FFEB4CA2019E655391402 /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = System/Library/Frameworks/SafariServices.framework; sourceTree = SDKROOT; };
+		28638E4E0944D8C11AA6067F /* ScreenCaptureKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenCaptureKit.framework; path = System/Library/Frameworks/ScreenCaptureKit.framework; sourceTree = SDKROOT; };
+		2CBC0D3905F6858BB1CCC3C2 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = popup.html; sourceTree = "<group>"; };
+		2ECB3FEB9C002844C83AD7FE /* SpeechRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognitionService.swift; sourceTree = "<group>"; };
+		4E3ED27DA7601A94C4E54D3A /* SharedConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedConfig.swift; sourceTree = "<group>"; };
+		587F7F96A7971DDD37D0E094 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = manifest.json; sourceTree = "<group>"; };
+		5F27A784D2A6B22227422523 /* BiliLiveCaptionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiliLiveCaptionApp.swift; sourceTree = "<group>"; };
+		77992CF36BC7271D2514E0FE /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
+		78B0614DBBF68C64C8B827EC /* BiliLiveCaptionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BiliLiveCaptionExtension.entitlements; sourceTree = "<group>"; };
+		7AA3685F191E793DED2423E4 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = SDKROOT; };
+		802679927ABFB244419E3E25 /* CaptionFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionFormatter.swift; sourceTree = "<group>"; };
+		8ACBFAD6FE70BDB6867DAD52 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
+		9CB55511C7965BF76AD778F2 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		A35EC794C41D33B5787BC569 /* CaptionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptionCoordinator.swift; sourceTree = "<group>"; };
+		B14EC604B0C537D3F4555232 /* BiliLiveCaptionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BiliLiveCaptionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2AEC7DF2BB4B8383ACF626A /* content.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = content.css; sourceTree = "<group>"; };
+		B801477B28956A447D24D3EF /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = background.js; sourceTree = "<group>"; };
+		BBD8B161E77F8B0F96084304 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BD6007A51327355FAD6D85AD /* BiliLiveCaption.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BiliLiveCaption.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5BBFC8F87ACAA794A18D8D9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C77252E63564138B2803346F /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		CBCC4554CEF8FE8513320E39 /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = content.js; sourceTree = "<group>"; };
+		CCCF8BC030BCFCAD7A1FFC4F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F70D1DFA74C8ED8903242CBB /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = popup.css; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D0017E14747AEFE054A2375 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F563E9644A52926CE0379110 /* SafariServices.framework in Frameworks */,
+				38F5BC4C783977CBB81CBF70 /* ScreenCaptureKit.framework in Frameworks */,
+				BABDE7B3FC32102A74A9733F /* Speech.framework in Frameworks */,
+				0E285C9BA95F4C9B2C484583 /* Network.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		594E42260DD99048F1BA9083 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DE32EF4727298FA802BFEA5 /* SafariServices.framework in Frameworks */,
+				DE799E9866DA44D8646D85AB /* AppKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A3C65C3B849E02369D7682A /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				78B0614DBBF68C64C8B827EC /* BiliLiveCaptionExtension.entitlements */,
+				BBD8B161E77F8B0F96084304 /* Info.plist */,
+				9CB55511C7965BF76AD778F2 /* SafariWebExtensionHandler.swift */,
+				B287406B1ACA7E3F8433F57F /* Resources */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		256495218DFF011324E4BE7A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C77252E63564138B2803346F /* AppKit.framework */,
+				7AA3685F191E793DED2423E4 /* Network.framework */,
+				283FFEB4CA2019E655391402 /* SafariServices.framework */,
+				28638E4E0944D8C11AA6067F /* ScreenCaptureKit.framework */,
+				77992CF36BC7271D2514E0FE /* Speech.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		55D5AD4F2A6133CAD133D74A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4E3ED27DA7601A94C4E54D3A /* SharedConfig.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		5D9CF7012E425E26413D464C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BD6007A51327355FAD6D85AD /* BiliLiveCaption.app */,
+				B14EC604B0C537D3F4555232 /* BiliLiveCaptionExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B287406B1ACA7E3F8433F57F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B801477B28956A447D24D3EF /* background.js */,
+				1BC0D1BF1B340E7C378B3DEC /* caption-logic.js */,
+				B2AEC7DF2BB4B8383ACF626A /* content.css */,
+				CBCC4554CEF8FE8513320E39 /* content.js */,
+				587F7F96A7971DDD37D0E094 /* manifest.json */,
+				F70D1DFA74C8ED8903242CBB /* popup.css */,
+				2CBC0D3905F6858BB1CCC3C2 /* popup.html */,
+				8ACBFAD6FE70BDB6867DAD52 /* popup.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C60DA19791378A99E3639203 = {
+			isa = PBXGroup;
+			children = (
+				DEA2790186B6D7760B8E1A08 /* App */,
+				1A3C65C3B849E02369D7682A /* Extension */,
+				55D5AD4F2A6133CAD133D74A /* Shared */,
+				256495218DFF011324E4BE7A /* Frameworks */,
+				5D9CF7012E425E26413D464C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DEA2790186B6D7760B8E1A08 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				07A39BB2A67D6D40CE40A3C6 /* BiliLiveCaption.entitlements */,
+				5F27A784D2A6B22227422523 /* BiliLiveCaptionApp.swift */,
+				A35EC794C41D33B5787BC569 /* CaptionCoordinator.swift */,
+				802679927ABFB244419E3E25 /* CaptionFormatter.swift */,
+				1579DB5299F38344064FB3D7 /* CaptionStore.swift */,
+				CCCF8BC030BCFCAD7A1FFC4F /* ContentView.swift */,
+				C5BBFC8F87ACAA794A18D8D9 /* Info.plist */,
+				20F4B94C3B8791AD8BE8B644 /* LocalCaptionServer.swift */,
+				14187ABAF069ECB2AEDB9F97 /* SafariAudioCapture.swift */,
+				2ECB3FEB9C002844C83AD7FE /* SpeechRecognitionService.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		30D308F2B1728C1E741AA013 /* BiliLiveCaption */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24F4466F5B76BF4CC94B63A9 /* Build configuration list for PBXNativeTarget "BiliLiveCaption" */;
+			buildPhases = (
+				E28998499AAA5158F15183B3 /* Sources */,
+				1D0017E14747AEFE054A2375 /* Frameworks */,
+				18A82BED4F54B4EBB2958E66 /* Embed Foundation Extensions */,
+				D871FB572D658FE76BCC1A6E /* Clear Extended Attributes Before Signing */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				02E808A88ED2C6E36D930E43 /* PBXTargetDependency */,
+			);
+			name = BiliLiveCaption;
+			packageProductDependencies = (
+			);
+			productName = BiliLiveCaption;
+			productReference = BD6007A51327355FAD6D85AD /* BiliLiveCaption.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9A657C2B9BB516CAA5DCA1D1 /* BiliLiveCaptionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 418636383F7202D8071D8A45 /* Build configuration list for PBXNativeTarget "BiliLiveCaptionExtension" */;
+			buildPhases = (
+				DB6008AD1BC72B74A0F9D6FA /* Sources */,
+				8E22E325D24F63EB2A21BFA3 /* Resources */,
+				594E42260DD99048F1BA9083 /* Frameworks */,
+				A59CDC655416B11F8FCD0E51 /* Clear Extended Attributes Before Signing */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BiliLiveCaptionExtension;
+			packageProductDependencies = (
+			);
+			productName = BiliLiveCaptionExtension;
+			productReference = B14EC604B0C537D3F4555232 /* BiliLiveCaptionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0C650D072FA45843D331D0F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					30D308F2B1728C1E741AA013 = {
+						DevelopmentTeam = B7H568VL9Z;
+						ProvisioningStyle = Automatic;
+					};
+					9A657C2B9BB516CAA5DCA1D1 = {
+						DevelopmentTeam = B7H568VL9Z;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 37035EF21C813D44A4EB95F3 /* Build configuration list for PBXProject "BiliLiveCaption" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C60DA19791378A99E3639203;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5D9CF7012E425E26413D464C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				30D308F2B1728C1E741AA013 /* BiliLiveCaption */,
+				9A657C2B9BB516CAA5DCA1D1 /* BiliLiveCaptionExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8E22E325D24F63EB2A21BFA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B95F06616C134B56238BCCD /* background.js in Resources */,
+				AC34121055C154D57E04F110 /* caption-logic.js in Resources */,
+				BBEBD64D589231BE02AE5BB2 /* content.css in Resources */,
+				636D712ED27C9C2402C671DA /* content.js in Resources */,
+				62C92AD2D3C15BFEDC97200C /* manifest.json in Resources */,
+				207B36FDB279526367158F49 /* popup.css in Resources */,
+				85E035BA9C87E4D26E01DADC /* popup.html in Resources */,
+				8EDA17CBFBA4D4F83D513078 /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A59CDC655416B11F8FCD0E51 /* Clear Extended Attributes Before Signing */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Clear Extended Attributes Before Signing";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ -n \"$TARGET_BUILD_DIR\" ] && [ -n \"$FULL_PRODUCT_NAME\" ]; then\n  /usr/bin/xattr -cr \"$TARGET_BUILD_DIR/$FULL_PRODUCT_NAME\" || true\nfi\n";
+		};
+		D871FB572D658FE76BCC1A6E /* Clear Extended Attributes Before Signing */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Clear Extended Attributes Before Signing";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ -n \"$TARGET_BUILD_DIR\" ] && [ -n \"$FULL_PRODUCT_NAME\" ]; then\n  /usr/bin/xattr -cr \"$TARGET_BUILD_DIR/$FULL_PRODUCT_NAME\" || true\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DB6008AD1BC72B74A0F9D6FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD9E1203AEFF43AF721BE454 /* SafariWebExtensionHandler.swift in Sources */,
+				CA0B9E98D47D761B66131A41 /* SharedConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E28998499AAA5158F15183B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00F2A98E0E718BB35E7CC6F8 /* BiliLiveCaptionApp.swift in Sources */,
+				72DD5034C6EFEACEBDC107F1 /* CaptionCoordinator.swift in Sources */,
+				6126322C39A9E7AC18441268 /* CaptionFormatter.swift in Sources */,
+				172A481AAA584AB29C2392F1 /* CaptionStore.swift in Sources */,
+				F2DCE0BF06662E5CC53677A7 /* ContentView.swift in Sources */,
+				6EE9F08311D78B283EF232E3 /* LocalCaptionServer.swift in Sources */,
+				B4569BC779EA44A56E084458 /* SafariAudioCapture.swift in Sources */,
+				3D60C40765EF54639C82E003 /* SharedConfig.swift in Sources */,
+				B8E4046AE830AE0E91C6F883 /* SpeechRecognitionService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		02E808A88ED2C6E36D930E43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9A657C2B9BB516CAA5DCA1D1 /* BiliLiveCaptionExtension */;
+			targetProxy = 8C9BB710CECE6C949FF7D784 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		18E5E2FA23EAB38E8AB5CF3B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/BiliLiveCaption.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "B站实时字幕";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption";
+				PRODUCT_NAME = BiliLiveCaption;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		28F8B178337B9124CD7A1241 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extension/BiliLiveCaptionExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BLC_EXTENSION_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = BiliLiveCaptionExtension;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		58F76FB253428EC1B6E96EE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extension/BiliLiveCaptionExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BLC_EXTENSION_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = BiliLiveCaptionExtension;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		6364AD3B0D4868E365A57450 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BLC_APP_GROUP = "group.$(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption";
+				BLC_BUNDLE_ID_PREFIX = "io.github.ranbygao-hub";
+				BLC_EXTENSION_BUNDLE_IDENTIFIER = "$(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption.Extension";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = B7H568VL9Z;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BA4EF95EF97B0DA469BB7E1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/BiliLiveCaption.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "B站实时字幕";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption";
+				PRODUCT_NAME = BiliLiveCaption;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		EE00ED001D4A773A5C6B8B8B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BLC_APP_GROUP = "group.$(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption";
+				BLC_BUNDLE_ID_PREFIX = "io.github.ranbygao-hub";
+				BLC_EXTENSION_BUNDLE_IDENTIFIER = "$(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption.Extension";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = B7H568VL9Z;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24F4466F5B76BF4CC94B63A9 /* Build configuration list for PBXNativeTarget "BiliLiveCaption" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18E5E2FA23EAB38E8AB5CF3B /* Debug */,
+				BA4EF95EF97B0DA469BB7E1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		37035EF21C813D44A4EB95F3 /* Build configuration list for PBXProject "BiliLiveCaption" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE00ED001D4A773A5C6B8B8B /* Debug */,
+				6364AD3B0D4868E365A57450 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		418636383F7202D8071D8A45 /* Build configuration list for PBXNativeTarget "BiliLiveCaptionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58F76FB253428EC1B6E96EE3 /* Debug */,
+				28F8B178337B9124CD7A1241 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0C650D072FA45843D331D0F2 /* Project object */;
+}

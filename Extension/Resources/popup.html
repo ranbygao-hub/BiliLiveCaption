@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B站实时字幕</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span class="logo">字</span>
+      <div>
+        <h1>B站实时字幕</h1>
+        <p id="status">正在连接…</p>
+      </div>
+    </header>
+
+    <label class="row switch-row">
+      <span>显示字幕层</span>
+      <input id="enabled" type="checkbox" checked>
+    </label>
+
+    <label class="font-row" for="font-size">
+      <span>字号</span>
+      <output id="font-size-value">32 px</output>
+    </label>
+    <input id="font-size" type="range" min="20" max="52" step="2" value="32">
+
+    <p id="error" class="error" hidden></p>
+    <button id="open-app" type="button">打开伴随应用</button>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
+

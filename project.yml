@@ -1,0 +1,72 @@
+name: BiliLiveCaption
+
+options:
+  bundleIdPrefix: io.github.ranbygao-hub
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: B7H568VL9Z
+    BLC_BUNDLE_ID_PREFIX: io.github.ranbygao-hub
+    BLC_APP_GROUP: group.$(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption
+    BLC_EXTENSION_BUNDLE_IDENTIFIER: $(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption.Extension
+
+targets:
+  BiliLiveCaption:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(BLC_BUNDLE_ID_PREFIX).BiliLiveCaption
+        PRODUCT_NAME: BiliLiveCaption
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/BiliLiveCaption.entitlements
+        INFOPLIST_KEY_CFBundleDisplayName: B站实时字幕
+    dependencies:
+      - target: BiliLiveCaptionExtension
+        embed: true
+      - sdk: SafariServices.framework
+      - sdk: ScreenCaptureKit.framework
+      - sdk: Speech.framework
+      - sdk: Network.framework
+    postBuildScripts:
+      - name: Clear Extended Attributes Before Signing
+        script: |
+          if [ -n "$TARGET_BUILD_DIR" ] && [ -n "$FULL_PRODUCT_NAME" ]; then
+            /usr/bin/xattr -cr "$TARGET_BUILD_DIR/$FULL_PRODUCT_NAME" || true
+          fi
+
+  BiliLiveCaptionExtension:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: Extension
+        excludes:
+          - Resources
+      - path: Shared
+      - path: Extension/Resources
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(BLC_EXTENSION_BUNDLE_IDENTIFIER)
+        PRODUCT_NAME: BiliLiveCaptionExtension
+        INFOPLIST_FILE: Extension/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Extension/BiliLiveCaptionExtension.entitlements
+        SKIP_INSTALL: YES
+    dependencies:
+      - sdk: SafariServices.framework
+      - sdk: AppKit.framework
+    postBuildScripts:
+      - name: Clear Extended Attributes Before Signing
+        script: |
+          if [ -n "$TARGET_BUILD_DIR" ] && [ -n "$FULL_PRODUCT_NAME" ]; then
+            /usr/bin/xattr -cr "$TARGET_BUILD_DIR/$FULL_PRODUCT_NAME" || true
+          fi
